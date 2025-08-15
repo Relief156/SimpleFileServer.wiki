@@ -7,7 +7,7 @@
 2. 使用 Java 启动：
 
    ```bash
-   java -jar xxx.jar
+   java -jar SimpleFileServer.jar
    ```
 
 3. 启动成功后，终端会提示类似以下内容，服务即已就绪：
